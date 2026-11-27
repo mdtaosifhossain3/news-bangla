@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+        <rss version="2.0"
+        xml:base="https://www.dhakapost.com/"
+        xmlns:atom="http://www.w3.org/2005/Atom"
+        xmlns:dc="http://purl.org/dc/elements/1.1/"
+        xmlns:media="http://search.yahoo.com/mrss/">
+        <channel>
+            <title>dhakapost.com  | RSS Feed</title>
+            <link>https://www.dhakapost.com/rss.xml</link>
+            <description>RSS news feed</description>
+            <atom:link href="https://www.dhakapost.com/rss/rss.xml" rel="self" type="application/rss+xml" />
+            <dc:language>bn-BD</dc:language>
+            <dc:creator>Dhaka Post(info@dhakapost.com)</dc:creator>
+			      <dc:rights>Copyright 2026 dhakapost.com</dc:rights>
+			      <dc:date>2026-11-26T06:03:1500:00</dc:date>
+    <item>
+        <title>পোল্ট্রি শিল্প দেশের অর্থনীতিতে ইতিবাচক ভূমিকা রাখছে: প্রধানমন্ত্রী</title>
+        <link>https://www.dhakapost.com/national/500974</link>
+        <pubDate>2026-11-26T12:02:43+06:00</pubDate>
+        <guid isPermaLink="false">https://www.dhakapost.com/national/500974</guid>
+        <media:content medium="image" width="1200" height="675" url="https://assets.dhakapost.com/og-image/media/imgAll/BG/2026November/pm-1-20261126120243.jpg?cid=500974"/>
+    </item>
+<item>
+        <title>ইন্দোনেশিয়ায় সোনার খনিতে বন্যা : ১৩ জন নিহত, আটকা আরও ১৩ জন</title>
+        <link>https://www.dhakapost.com/international/500973</link>
+        <pubDate>2026-11-26T12:01:58+06:00</pubDate>
+        <guid isPermaLink="false">https://www.dhakapost.com/international/500973</guid>
+        <media:content medium="image" width="1200" height="675" url="https://assets.dhakapost.com/og-image/media/imgAll/BG/2026November/indonesia-25-20261126120158.jpg?cid=500973"/>
+    </item>
+<item>
+        <title>বাংলাদেশ-চীনের সম্পর্ক নতুন উচ্চতায় : রাষ্ট্রদূত</title>
+        <link>https://www.dhakapost.com/national/500972</link>
+        <pubDate>2026-11-26T11:59:50+06:00</pubDate>
+        <guid isPermaLink="false">https://www.dhakapost.com/national/500972</guid>
+        <media:content medium="image" width="1200" height="675" url="https://assets.dhakapost.com/og-image/media/imgAll/BG/2026November/china-20261126115950.jpg?cid=500972"/>
+    </item>
+<item>
+        <title>এবার সিনেমায় গাইবেন বুবলী</title>
+        <link>https://www.dhakapost.com/entertainment/500971</link>
+        <pubDate>2026-11-26T11:54:29+06:00</pubDate>
+        <guid isPermaLink="false">https://www.dhakapost.com/entertainment/500971</guid>
+        <media:content medium="image" width="1200" height="675" url="https://assets.dhakapost.com/og-image/media/imgAll/BG/2026November/bubly-1-20261126115428.jpg?cid=500971"/>
+    </item>
+<item>
+        <title>চ্যাটজিপিটির উন্নত মডেল ব্যবহারে সীমা কমতে পারে</title>
+        <link>https://www.dhakapost.com/technology/500970</link>
+        <pubDate>2026-11-26T11:52:39+06:00</pubDate>
+        <guid isPermaLink="false">https://www.dhakapost.com/technology/500970</guid>
+        <media:content medium="image" width="1200" height="675" url="https://assets.dhakapost.com/og-image/media/imgAll/BG/2026November/open-ai-20261126115239.jpg?cid=500970"/>
+    </item>
+</channel>
+        </rss>

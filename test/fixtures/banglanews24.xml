@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0"
+        xmlns:atom="http://www.w3.org/2005/Atom"
+        xmlns:media="http://search.yahoo.com/mrss/">
+
+        <channel>
+            <title>Banglanews24.com</title>
+            <link>https://www.banglanews24.com</link>
+            <description>Latest News</description>
+            <language>bn-BD</language>
+
+            <atom:link
+                href="https://www.banglanews24.com/recent-rss.xml"
+                rel="self"
+                type="application/rss+xml"/>
+
+            
+            <item>
+                <title><![CDATA[রোমানিয়ান পপতারকা ওটিলিয়া এখন ঢাকায়]]></title>
+                <link>https://www.banglanews24.com/entertainment/news/bd/1695938.details</link>
+                <guid isPermaLink="true">https://www.banglanews24.com/entertainment/news/bd/1695938.details</guid>
+                <pubDate>Thu, 26 Nov 2026 11:41:19</pubDate>
+                <description><![CDATA[রোমানিয়ান পপতারকা ওটিলিয়া এখন ঢাকায়]]></description>
+                <category><![CDATA[]]></category>
+                <enclosure url="https://bn-cdn.banglanews24.com/public/news_images/2026/11/26/thumbnail/1795671678-68b69644238bfd3d60b8699315f43ed6.jpg" type="image/jpeg"/>
+            </item>
+<item>
+                <title><![CDATA[সাবেক এমপি আনারের মেয়ে ডরিন গ্রেপ্তার]]></title>
+                <link>https://www.banglanews24.com/national/news/bd/1695937.details</link>
+                <guid isPermaLink="true">https://www.banglanews24.com/national/news/bd/1695937.details</guid>
+                <pubDate>Thu, 26 Nov 2026 11:39:20</pubDate>
+                <description><![CDATA[সাবেক এমপি আনারের মেয়ে ডরিন গ্রেপ্তার]]></description>
+                <category><![CDATA[]]></category>
+                <enclosure url="https://bn-cdn.banglanews24.com/public/news_images/2026/11/26/thumbnail/1795671559-21092b583bfdcc370feb2fba58580375.jpg" type="image/jpeg"/>
+            </item>
+<item>
+                <title><![CDATA[আগুনে পুড়লো সড়কের পাশে দাঁড়িয়ে থাকা বাস]]></title>
+                <link>https://www.banglanews24.com/saradesh/news/bd/1695936.details</link>
+                <guid isPermaLink="true">https://www.banglanews24.com/saradesh/news/bd/1695936.details</guid>
+                <pubDate>Thu, 26 Nov 2026 11:35:06</pubDate>
+                <description><![CDATA[আগুনে পুড়লো সড়কের পাশে দাঁড়িয়ে থাকা বাস]]></description>
+                <category><![CDATA[]]></category>
+                <enclosure url="https://bn-cdn.banglanews24.com/public/news_images/2026/11/26/thumbnail/1795671305-373e79c95831a03a92496c4114fad2ff.jpg" type="image/jpeg"/>
+            </item>
+<item>
+                <title><![CDATA[বাংলাদেশ-চীনের সম্পর্ক নতুন উচ্চতায় উন্নীত: রাষ্ট্রদূত]]></title>
+                <link>https://www.banglanews24.com/national/news/bd/1695935.details</link>
+                <guid isPermaLink="true">https://www.banglanews24.com/national/news/bd/1695935.details</guid>
+                <pubDate>Thu, 26 Nov 2026 11:34:04</pubDate>
+                <description><![CDATA[বাংলাদেশ-চীনের সম্পর্ক নতুন উচ্চতায় উন্নীত: রাষ্ট্রদূত]]></description>
+                <category><![CDATA[]]></category>
+                <enclosure url="https://bn-cdn.banglanews24.com/public/news_images/2026/11/26/thumbnail/1795671243-c270eb7dd0e8b6b2e46e7b8efb3a1362.jpg" type="image/jpeg"/>
+            </item>
+<item>
+                <title><![CDATA[নারায়ণগঞ্জে সাত খুন মামলায় দ্বিতীয় দিনের আপিল শুনানি চলছে]]></title>
+                <link>https://www.banglanews24.com/national/news/bd/1695934.details</link>
+                <guid isPermaLink="true">https://www.banglanews24.com/national/news/bd/1695934.details</guid>
+                <pubDate>Thu, 26 Nov 2026 11:28:15</pubDate>
+                <description><![CDATA[নারায়ণগঞ্জে সাত খুন মামলায় দ্বিতীয় দিনের আপিল শুনানি চলছে]]></description>
+                <category><![CDATA[]]></category>
+                <enclosure url="https://bn-cdn.banglanews24.com/public/news_images/2026/11/26/thumbnail/1795670894-3e30d3baa0f351bbde0d94c7d97db558.jpg" type="image/jpeg"/>
+            </item>
+
+
+        </channel>
+        </rss>

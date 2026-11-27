@@ -1,0 +1,14 @@
+# Copy to android/key.properties and fill in. NEVER commit key.properties
+# or the .jks file — they are listed in android/.gitignore.
+#
+# Create the upload keystore once (keep it and the passwords somewhere safe):
+#   keytool -genkey -v -keystore ~/newsflutt-upload.jks -keyalg RSA \
+#           -keysize 2048 -validity 10000 -alias upload
+#
+# Then in Play Console enable "Play App Signing" (default for new apps);
+# this keystore is only your *upload* key and Google can reset it if lost.
+
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=upload
+storeFile=/home/YOUR_USER/newsflutt-upload.jks
